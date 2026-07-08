@@ -2,13 +2,14 @@
 import React, { useState } from "react";
 
 const Selection = ({ applyColor }) => {
-  const [style, setStyle] = useState({});
+  const [selectionStyle, setSelectionStyle] = useState({});
 
   return (
     <div
+      
       className="fix-box"
-      style={style}
-      onClick={() => applyColor(setStyle)}
+      style={selectionStyle}
+      onClick={() => applyColor(setSelectionStyle)}
     ></div>
   );
 };
