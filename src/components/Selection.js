@@ -6,11 +6,12 @@ const Selection = ({ applyColor }) => {
 
   return (
     <div
-      
       className="fix-box"
       style={selectionStyle}
       onClick={() => applyColor(setSelectionStyle)}
-    ></div>
+    >
+          Selection
+    </div>
   );
 };
 
